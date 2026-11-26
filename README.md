@@ -3,8 +3,30 @@
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
 ![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24573043.svg)](https://doi.org/10.5281/zenodo.24573043)
 
 A Python-based tool for detecting phishing emails using machine learning and explaining the predictions with Explainable AI (XAI) techniques.
+
+## 📄 Technical Preprint & Citation
+
+An empirical two-generation technical preprint auditing this repository and its local-first calibrated successor ([dory.mx](https://dory.mx)) is archived on Zenodo with a permanent DOI:
+
+- **Preprint (PDF, IEEE 2-column, CC BY 4.0):** *From Dense Multilingual Embeddings to Calibrated Local-First Phishing Triage: An Empirical Systems Audit of Explainable AI Trade-Offs and Agentic Guardrails*
+- **Version DOI (v1.0.0):** [10.5281/zenodo.24573043](https://doi.org/10.5281/zenodo.24573043) · **Concept DOI (All Versions):** [10.5281/zenodo.24573042](https://doi.org/10.5281/zenodo.24573042)
+- **Author:** Carlos Alberto Aceves Cabrera ([ORCID: 0009-0009-5874-9093](https://orcid.org/0009-0009-5874-9093))
+
+```bibtex
+@misc{aceves_cabrera_2026_xai_phishing,
+  author       = {Aceves Cabrera, Carlos Alberto},
+  title        = {From Dense Multilingual Embeddings to Calibrated Local-First Phishing Triage: An Empirical Systems Audit of Explainable AI Trade-Offs and Agentic Guardrails},
+  month        = nov,
+  year         = 2026,
+  publisher    = {Zenodo},
+  version      = {1.0.0},
+  doi          = {10.5281/zenodo.24573043},
+  url          = {https://doi.org/10.5281/zenodo.24573043}
+}
+```
 
 ## 📖 Table of Contents
 - [About the Project](#about-the-project)
