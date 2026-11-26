@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: "If you use this software or reference the empirical audit, please cite the accompanying Zenodo preprint."
+title: "From Dense Multilingual Embeddings to Calibrated Local-First Phishing Triage: An Empirical Systems Audit of Explainable AI Trade-Offs and Agentic Guardrails"
+type: software
+authors:
+  - family-names: "Aceves Cabrera"
+    given-names: "Carlos Alberto"
+    orcid: "https://orcid.org/0009-0009-5874-9093"
+    affiliation: "Centro Universitario de Guadalajara (CUGDL), Universidad de Guadalajara"
+    email: "carlos.aceves6195@alumnos.udg.mx"
+repository-code: "https://github.com/Charly-bite/xai-phishing-detector"
+url: "https://dory.mx"
+doi: "10.5281/zenodo.24573043"
+license: MIT
+version: "1.0.0"
+date-released: "2026-11-26"
+keywords:
+  - explainable-ai
+  - phishing-detection
+  - shap
+  - lime
+  - calibrated-classification
+  - indirect-prompt-injection
+  - local-first-security
